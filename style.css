@@ -1,0 +1,108 @@
+:root{
+  --bg-top:#d9d9d9;
+  --bg-bottom:#0a0a0a;
+  --accent:#ff0000;
+  --nav-text:#ff0000;
+  --nav-text-dim:#000000;
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+
+html,body{
+  height:100%;
+  font-family:"Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background:#000;
+}
+
+.hero{
+  position:relative;
+  min-height:100vh;
+  width:100%;
+  overflow:hidden;
+  background:linear-gradient(to bottom, #ffffff 0%, #0a0a0a 100%);
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  background:
+    linear-gradient(to top, rgba(0,0,0,0.35), rgba(255, 255, 255, 0.23) 35%),
+    url("plexusDesign.png") center/cover no-repeat;
+  opacity:0.75;
+  pointer-events:none;
+  transform: scaleX(-1);
+}
+
+nav{
+  position:relative;
+  z-index:3;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:2.75rem;
+  padding:1.6rem 3rem;
+  border-bottom:none;
+}
+
+nav a{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  line-height:1;
+  color:var(--nav-text-dim);
+  text-decoration:none;
+  font-size:0.98rem;
+  font-weight:500;
+  letter-spacing:0.01em;
+  padding-bottom:0.4rem;
+  transition:color 0.2s ease;
+}
+
+nav a:hover{
+  color:var(--nav-text);
+}
+
+nav a.active{
+  color:var(--nav-text);
+  text-shadow:0 1px 4px rgba(0,0,0,0.35);
+}
+
+nav a:focus,
+nav a:focus-visible{
+  outline:none;
+}
+
+nav a:hover::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:2px;
+  background:var(--accent);
+  border-radius:2px;
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  min-height:calc(100vh - 80px);
+  padding:2rem;
+}
+
+@media (max-width:768px){
+  nav{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:1.25rem;
+    padding:1.25rem 1.5rem;
+  }
+  nav a{ font-size:0.9rem; }
+}
