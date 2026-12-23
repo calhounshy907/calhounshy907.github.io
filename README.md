@@ -15,6 +15,16 @@ npx hexo new "文章标题"   # 新建文章，生成在 source/_posts/
 npx hexo server           # 本地预览 http://localhost:4000
 ```
 
+## 上传照片
+
+```bash
+npm run photos -- ~/Pictures/黄山 travel/2026/huangshan
+```
+
+压缩文件夹里的照片（JPG、PNG、WebP、HEIC）、去掉 GPS 等信息后上传到腾讯云 COS，并输出可以直接粘贴进文章的 Markdown。原图不会改动；加 `--dry-run` 只处理不上传。
+
+需要先安装并配置 [coscli](https://github.com/tencentyun/coscli)；HEIC 只支持在 macOS 上处理。
+
 ## 发布
 
 推送到 `hexo` 分支后，GitHub Actions（`.github/workflows/deploy.yml`）会自动构建并发布到 `master`。

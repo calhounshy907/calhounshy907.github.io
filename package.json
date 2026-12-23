@@ -29,5 +29,11 @@
     "node-fetch": "^2.7.0",
     "parse5": "^8.1.1",
     "domutils": "^4.0.3"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  },
+  "scripts": {
+    "photos": "node tools/upload-photos.mjs"
   }
 }
