@@ -70,23 +70,6 @@ pagination_dir: page
 theme: next
 
 
-live2d:
-  enable: true
-  scriptFrom: local
-  pluginRootPath: live2dw/
-  pluginJsPath: lib/
-  pluginModelPath: assets/
-  tagMode: false
-  debug: false
-  model:
-    use: live2d-widget-model-hijiki
-  display:
-    position: left
-    width: 150
-    height: 300
-  mobile:
-    show: false
-
 
 # Deployment Deploy
 ## Docs: https://hexo.io/docs/deployment.html

@@ -74,4 +74,3 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 - npm 使用 npmmirror 源时 `npm audit` 不可用，要加 `--registry=https://registry.npmjs.org`。
 - 报错 `Could not load the "sharp" module`：多半是用到了 ChatGPT 应用自带的 Node。用 `which node` 检查，换成 nvm 的 Node。
 - 自定义域名已停用，不要恢复 `CNAME` 文件。
-- 左下角的猫来自 `hexo-helper-live2d`，在 `_config.yml` 的 `live2d` 里配置。
