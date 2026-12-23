@@ -107,6 +107,8 @@ movies:
   想看:
     - title: 模范出租车
       cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/6bf2e5dd6a2d.webp
+    - title: 绝命毒师
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/f65262c88702.webp
   看过:
     - title: 大秦帝国
       cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/6d5b2c285408.webp
@@ -114,6 +116,20 @@ movies:
       cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/1d516364f47f.webp
     - title: 越狱
       cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/b741964641fd.webp
+    - title: 爱在黎明破晓前
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/276a4f8677fa.webp
+    - title: 爱在日落黄昏时
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/b33dc03d0040.webp
+    - title: 爱在午夜降临前
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/9d93e9a72411.webp
+    - title: 秒速5厘米
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/906eb2ea6553.webp
+    - title: 言叶之庭
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/bcfb2c178687.webp
+    - title: 让子弹飞
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/88c071507055.webp
+    - title: 黄石
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/ad56fded6478.webp
 
 games:
   正在玩:
