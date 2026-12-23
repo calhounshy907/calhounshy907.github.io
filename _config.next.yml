@@ -6,6 +6,8 @@ scheme: Muse
 favicon:
   small: /favicon.ico
   medium: /favicon.ico
+  apple_touch_icon: /images/apple-touch-icon.png
+  safari_pinned_tab: false
 
 menu:
   home: / || fa fa-home
