@@ -50,6 +50,10 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 
 写法是建议，以用户的要求为准。
 
+## 作品页
+
+`source/projects/index.md`，每个作品是一个 `<div class="project">` 卡片（截图、名称、介绍、链接）。截图用 1280×800 窗口，上传到 COS 的 `projects`。放哪些作品由用户决定，不要自行增加。
+
 ## 图片（腾讯云 COS）
 
 - 图片存在 COS 桶 `blog-1256977701`（`ap-chengdu`），不要提交到仓库。
