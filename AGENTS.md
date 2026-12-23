@@ -10,6 +10,7 @@
 - `master`：自动生成的网页，GitHub Pages 从这里发布。不要手动修改，也不要和 `hexo` 互相合并（两者没有共同历史）。
 - 推送到 `hexo` 就等于上线：GitHub Actions 会构建并发布。只在用户明确要求时才 commit 和 push。
 - 动手前先 `git fetch`，确认本地没有落后于 `origin/hexo`。
+- 只通过推送 `hexo` 发布，不要安装 `hexo-deployer-git` 或运行 `hexo deploy`。
 - 推送后确认 Deploy 工作流成功，再打开线上页面检查；页面更新可能晚一两分钟。
 - Commit message 用英文，遵循 Conventional Commits。
 

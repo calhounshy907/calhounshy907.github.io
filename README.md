@@ -28,5 +28,3 @@ npm run photos -- ~/Pictures/黄山 travel/2026/huangshan
 ## 发布
 
 推送到 `hexo` 分支后，GitHub Actions（`.github/workflows/deploy.yml`）会自动构建并发布到 `master`。
-
-也可以在本地手动发布：`npx hexo clean && npx hexo deploy`
