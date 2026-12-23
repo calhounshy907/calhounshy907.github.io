@@ -4,14 +4,6 @@ date: 2026-12-23 15:00:00
 comments: false
 ---
 
-<style>
-.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 32px 24px; margin: 20px 0 40px; }
-.project img { display: block; width: 100%; height: auto; margin: 0; border: 1px solid rgba(128, 128, 128, .25); border-radius: 6px; }
-.project h3 { margin: 12px 0 4px; }
-.project p { margin: 0 0 6px; font-size: .9em; line-height: 1.7; text-align: left; }
-.project > a { border: 0; }
-</style>
-
 把生活里的小麻烦做成小工具。这里是我做过的产品和小玩意。
 
 ## 在做的产品

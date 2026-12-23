@@ -47,6 +47,10 @@ highlight:
 marked:
   lazyload: true
 
+# Article list, the home page is source/index.md
+index_generator:
+  path: posts
+
 # Category & Tag
 default_category: uncategorized
 category_map:

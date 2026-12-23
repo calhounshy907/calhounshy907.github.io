@@ -38,7 +38,7 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
   ---
   ```
 
-- 首段之后加 `<!-- more -->`，首页只显示它前面的内容。
+- 首段之后加 `<!-- more -->`，文章列表页（`/posts/`）只显示它前面的内容。
 - 经历、数据、评分和感受以用户提供的为准，缺了就问，不要编造。
 
 | 分类 | COS 路径示例 | 写法 |
@@ -55,6 +55,20 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 
 `source/projects/index.md`，每个作品是一个 `<div class="project">` 卡片（截图、名称、介绍、链接）。截图用 1280×800 窗口，上传到 COS 的 `projects`。放哪些作品由用户决定，不要自行增加。
 
+## 书、影视、游戏
+
+- 页面是 `/books/`、`/movies/`、`/games/`，从首页的小色块进入；清单在 `source/_data/shelf.yml`，按“正在看 / 想看 / 看过”的顺序分组（游戏是“正在玩 / 想玩 / 玩过”），增减或换组只改这个文件。
+- 封面用 `npm run photos` 传到 COS 的 `books/covers`、`movies/covers`、`games/covers`，上传前确认图片是对的作品，宽度 480 左右就够。
+- 首页的“健身”链接到 <https://health.kochiya.top/>。
+
+## 外观
+
+- 风格与 <https://about.kochiya.top> 一致：霞鹜文楷字体、暖白底、橙色点缀、波浪线、淡彩圆角卡片。改动要保持统一，并检查桌面、手机和深色模式。
+- 样式都在 `custom/`，通过 `_config.next.yml` 的 `custom_file_path` 接入：`styles.styl` 是样式，`head.njk` 加载字体。不要放进 `source/_data`，Hexo 会把模板当数据处理而报错。
+- 首页是 `source/index.md`：自我介绍、作品、最近文章。没有单独的“关于”页，`/about/` 跳转到首页。文章卡片列表在 `/posts/`。
+- 分类和标签合并在 `/categories/`，`/tags/` 只做跳转。
+- 首页的作品和最近文章、分类页的列表都由 `scripts/pages.js` 替换页面里的占位注释生成，不要手写。
+
 ## 图片（腾讯云 COS）
 
 - 图片存在 COS 桶 `blog-1256977701`（`ap-chengdu`），不要提交到仓库。
@@ -70,7 +84,7 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 ## 容易踩的坑
 
 - 主题装在 `node_modules` 里，配置改 `_config.next.yml`；不要改 `node_modules`，升级会丢。
-- 辅助脚本放 `tools/`，不要放 `scripts/`：Hexo 会自动执行 `scripts/` 里的 JS。
+- 手动运行的脚本放 `tools/`。`scripts/` 只放 Hexo 扩展，里面的 JS 每次构建都会自动执行。
 - `package.json` 里 `overrides` 的 `parse5` 和 `domutils` 用于修复安全漏洞，等上游更新后可以删除。
 - npm 使用 npmmirror 源时 `npm audit` 不可用，要加 `--registry=https://registry.npmjs.org`。
 - 报错 `Could not load the "sharp" module`：多半是用到了 ChatGPT 应用自带的 Node。用 `which node` 检查，换成 nvm 的 Node。

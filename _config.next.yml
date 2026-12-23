@@ -9,14 +9,13 @@ favicon:
 
 menu:
   home: / || fa fa-home
+  文章: /posts/ || fa fa-pen
   archives: /archives/ || fa fa-archive
   categories: /categories/ || fa fa-th
-  tags: /tags/ || fa fa-tags
   作品: /projects/ || fa fa-cubes
-  about: /about/ || fa fa-user
 
 avatar:
-  url: /images/profile.jpg
+  url: /images/avatar.jpg
 
 sidebar:
   position: left
@@ -62,21 +61,20 @@ read_more_btn: true
 # Click images to zoom
 fancybox: true
 
+menu_settings:
+  icons: false
+
+# LXGW WenKai is loaded in custom/head.njk
 font:
   enable: true
-  host:
   global:
-    external: true
-    family: Monda
-  title:
-    external: true
-    family: Lobster Two
-  headings:
-    external: true
-    family: Roboto Slab
-  posts:
-    external: true
-    family:
+    external: false
+    family: LXGW WenKai
   codes:
     external: true
     family: PT Mono
+
+# Site appearance lives in custom
+custom_file_path:
+  head: custom/head.njk
+  style: custom/styles.styl

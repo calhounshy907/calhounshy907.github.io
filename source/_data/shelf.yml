@@ -1,0 +1,63 @@
+# 书、影视、游戏的清单，页面由 scripts/pages.js 生成。
+# cover 用 npm run photos 上传封面后得到的链接。
+
+books:
+  正在看:
+    - title: 穷查理宝典
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/242cb900871d.webp
+    - title: 投资中最重要的事
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/7aee81580699.webp
+  想看:
+    - title: '1984'
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/a5cd9154cc38.webp
+    - title: 金阁寺
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/aea9ded54a46.webp
+  看过:
+    - title: 白夜行
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/8a4f99084eb1.webp
+    - title: 纳瓦尔宝典
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/0259e81a1da6.webp
+    - title: 挪威的森林
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/books/covers/ee299a6f1234.webp
+
+movies:
+  正在看:
+    - title: 纸牌屋
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/1e86c3d5d2ef.webp
+  想看:
+    - title: 模范出租车
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/6bf2e5dd6a2d.webp
+  看过:
+    - title: 大秦帝国
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/6d5b2c285408.webp
+    - title: 大明王朝1566
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/1d516364f47f.webp
+    - title: 越狱
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/movies/covers/b741964641fd.webp
+
+games:
+  正在玩:
+    - title: GTA 6
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/ba9d7103243c.webp
+  想玩:
+    - title: 影之刃零
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/02b616387bac.webp
+  玩过:
+    - title: 荒野大镖客 II
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/5cfb95eaed8a.webp
+    - title: 看门狗 2
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/e024e1f69227.webp
+    - title: 潜水员戴夫
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/1f67a3bf2039.webp
+    - title: GTA 5
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/1d180d594c4e.webp
+    - title: 光与影：33号远征队
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/7ff74411a0d9.webp
+    - title: 人中之龙 7
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/3be697d947f0.webp
+    - title: 最后生还者
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/9f55629701dc.webp
+    - title: 刺客信条：起源
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/5923ebecffb0.webp
+    - title: 塞尔达传说：旷野之息
+      cover: https://blog-1256977701.cos.ap-chengdu.myqcloud.com/games/covers/cde228ada8e8.webp
