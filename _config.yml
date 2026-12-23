@@ -44,6 +44,9 @@ highlight:
   auto_detect: false
   tab_replace:
 
+marked:
+  lazyload: true
+
 # Category & Tag
 default_category: uncategorized
 category_map:

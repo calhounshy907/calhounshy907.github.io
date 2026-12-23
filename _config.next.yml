@@ -59,6 +59,9 @@ post_meta:
 excerpt_description: true
 read_more_btn: true
 
+# Click images to zoom
+fancybox: true
+
 font:
   enable: true
   host:
