@@ -386,6 +386,36 @@ header.header {
   }
 }
 
+// 并排的照片：默认两张等宽，--cols 按宽高比分配列宽，让高度对齐
+.post-body .photos {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: var(--cols, 1fr 1fr);
+  margin: 20px 0 32px;
+
+  p {
+    display: contents;
+  }
+
+  br {
+    display: none;
+  }
+
+  a {
+    border: 0;
+    display: block;
+  }
+
+  img {
+    border-radius: 10px;
+    display: block;
+    height: 100%;
+    margin: 0;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
 // 归档
 .posts-collapse .post-content {
   .post-header:hover::before, .collection-title::before, .collection-year::before {
