@@ -17,7 +17,7 @@
     "hexo-renderer-marked": "^7.0.1",
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
-    "hexo-theme-next": "^8.29.0",
+    "hexo-theme-next": "^8.29.1",
     "live2d-widget-model-hibiki": "^1.0.5",
     "live2d-widget-model-hijiki": "^1.0.5"
   },
@@ -26,6 +26,8 @@
     "opencollective": "npm:empty-npm-package@1.0.0",
     "chokidar": "^3.6.0",
     "minimist": "^1.2.8",
-    "node-fetch": "^2.7.0"
+    "node-fetch": "^2.7.0",
+    "parse5": "^8.1.1",
+    "domutils": "^4.0.3"
   }
 }
