@@ -8,6 +8,10 @@ categories:
 date: 2018-03-14 20:49:49
 ---
 
+{% note warning %}
+本文写于 2018 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 
 首先是我们的 XML 文件
 ``` xml

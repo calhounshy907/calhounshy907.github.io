@@ -9,6 +9,10 @@ categories:
 date: 2017-12-04 21:35:21
 ---
 
+{% note warning %}
+本文写于 2017 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 
 <blockquote class="blockquote-center">
 最近在自学 Java Web 开发, 听到公司 .Net 组经常说到一个词, 单点登录, 于是乎想着自己是否能用 Java 来实现一下, 于是有了下面的文章。

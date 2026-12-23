@@ -9,6 +9,10 @@ categories:
 date: 2020-04-25 19:03:25
 ---
 
+{% note warning %}
+本文写于 2020 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 
 ![spring-boot-graphql-mysql-crud-apis-feature-image](https://blog-1256977701.cos.ap-chengdu.myqcloud.com/SpringBoot_GraphQL_MySQL实现CRUD/封面图.png)
 

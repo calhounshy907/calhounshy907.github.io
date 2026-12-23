@@ -7,6 +7,10 @@ categories:
 date: 2017-10-13 16:44:57
 ---
 
+{% note warning %}
+本文写于 2017 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 
 原文链接: [How to Use Celery and RabbitMQ with Django](https://simpleisbetterthancomplex.com/tutorial/2017/08/20/how-to-use-celery-with-django.html#celery-basic-setup)
 

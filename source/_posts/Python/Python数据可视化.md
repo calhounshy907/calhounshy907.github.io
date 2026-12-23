@@ -5,6 +5,10 @@ categories: [Python]
 date: 2016-05-25 12:02:33
 ---
 
+{% note warning %}
+本文写于 2016 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 ### 基础
 
 用python的matplotlib模块画最简单的折线图, 及在图中添加文字和图例

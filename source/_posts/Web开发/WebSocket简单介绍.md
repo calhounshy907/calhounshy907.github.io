@@ -5,6 +5,10 @@ tags: [WebSocket]
 categories: [Web开发]
 ---
 
+{% note warning %}
+本文写于 2017 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 ## WebSocket 是什么
 阮一峰老师有过一篇博文清晰易懂地介绍了 [WebSocket](http://www.ruanyifeng.com/blog/2017/05/websocket.html)
 

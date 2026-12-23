@@ -5,6 +5,10 @@ tags: [Django]
 categories: [Web开发]
 ---
 
+{% note warning %}
+本文写于 2017 年，内容可能已过时，仅供参考。
+{% endnote %}
+
 原文链接: [How to Deploy a Django Application to Digital Ocean](https://simpleisbetterthancomplex.com/tutorial/2016/10/14/how-to-deploy-to-digital-ocean.html)
 
 默认你已经拥有自己的云主机, 本文系统为 Ubuntu 16.04, 其他类Unix系统操作类似
