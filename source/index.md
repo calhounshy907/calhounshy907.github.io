@@ -14,7 +14,7 @@ toc:
 <p>这个博客从 2015 年开始写，早年多是技术笔记。以后想多记一些生活：</p>
 <ul class="intro-topics">
 <li><a href="/categories/旅行/"><span>🧭</span>走过的路</a></li>
-<li><span>⛰️</span>爬过的山</li>
+<li><a href="/categories/徒步/"><span>⛰️</span>爬过的山</a></li>
 <li><a href="https://health.kochiya.top/"><span>💪</span>健身</a></li>
 </ul>
 <ul class="intro-topics">
