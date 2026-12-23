@@ -65,9 +65,9 @@ npm run photos -- <照片文件夹> <COS 路径>         # 上传照片，输出
 
 - 风格与 <https://about.kochiya.top> 一致：霞鹜文楷字体、暖白底、橙色点缀、波浪线、淡彩圆角卡片。改动要保持统一，并检查桌面、手机和深色模式。
 - 样式都在 `custom/`，通过 `_config.next.yml` 的 `custom_file_path` 接入：`styles.styl` 是样式，`head.njk` 加载字体。不要放进 `source/_data`，Hexo 会把模板当数据处理而报错。
-- 首页是 `source/index.md`：自我介绍、作品、最近文章。没有单独的“关于”页，`/about/` 跳转到首页。文章卡片列表在 `/posts/`。
+- 首页是 `source/index.md`，只放自我介绍。没有单独的“关于”页，`/about/` 跳转到首页。文章卡片列表在 `/posts/`。
 - 分类和标签合并在 `/categories/`，`/tags/` 只做跳转。
-- 首页的作品和最近文章、分类页的列表都由 `scripts/pages.js` 替换页面里的占位注释生成，不要手写。
+- 分类页和书、影视、游戏页的列表都由 `scripts/pages.js` 替换页面里的占位注释生成，不要手写。
 
 ## 图片（腾讯云 COS）
 

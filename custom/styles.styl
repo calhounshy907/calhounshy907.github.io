@@ -183,6 +183,10 @@ header.header {
     list-style: none;
     margin: 4px 0 32px;
     padding: 0;
+
+    &:has(+ .intro-topics) {
+      margin-bottom: 12px;
+    }
   }
 
   li {
@@ -393,38 +397,6 @@ header.header {
   }
 }
 
-// 首页最近文章
-.post-body .recent {
-  list-style: none;
-  margin: 8px 0 20px;
-  padding: 0;
-
-  li {
-    align-items: baseline;
-    border-bottom: 1px dashed var(--line);
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    margin: 0;
-    padding: 10px 0;
-    text-align: left;
-  }
-
-  time {
-    color: var(--muted);
-    flex: none;
-    font-size: .85em;
-  }
-
-  a {
-    border: 0;
-
-    &:hover {
-      color: var(--accent);
-    }
-  }
-}
-
 // 分类与标签
 .post-body .taxonomy {
   display: flex;
@@ -531,13 +503,6 @@ header.header {
   margin: 20px 0 40px;
 }
 
-// 首页的作品一排三个
-@media (min-width: 768px) {
-  .intro ~ .projects {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
 .project {
   background: var(--card);
   border: 1px solid var(--line);
@@ -622,6 +587,25 @@ header.header {
   .post-body .shelf {
     gap: 20px 14px;
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  // 缩小一点，手机上一行也放得下三个
+  .post-body .intro .intro-topics {
+    gap: 8px;
+
+    li {
+      font-size: .9em;
+      padding: 10px;
+    }
+
+    a {
+      margin: -10px;
+      padding: 10px;
+    }
+
+    span {
+      margin-right: 4px;
+    }
   }
 
   .post-body .intro .hello-title {

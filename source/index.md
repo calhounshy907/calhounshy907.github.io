@@ -16,22 +16,12 @@ toc:
 <li><span>🧭</span>走过的路</li>
 <li><span>⛰️</span>爬过的山</li>
 <li><a href="https://health.kochiya.top/"><span>💪</span>健身</a></li>
+</ul>
+<ul class="intro-topics">
 <li><a href="/books/"><span>📚</span>读过的书</a></li>
-<li><a href="/movies/"><span>🎬</span>看过的电影和剧</a></li>
+<li><a href="/movies/"><span>🎬</span>看过的剧</a></li>
 <li><a href="/games/"><span>🎮</span>玩过的游戏</a></li>
 </ul>
 <p>很温和，比较懒。喜欢雨天喝红茶、听歌、看闲书。买书如山崩，看书如抽丝。</p>
 <p class="intro-dream">梦想是成为一个<span class="wavy">有趣的人</span>。</p>
 </div>
-
-## 在做的产品
-
-<!-- projects -->
-
-[全部作品 →](/projects/)
-
-## 最近写的
-
-<!-- recent -->
-
-[全部文章 →](/posts/)
